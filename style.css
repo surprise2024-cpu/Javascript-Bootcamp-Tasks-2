@@ -1,0 +1,118 @@
+:root {
+    --bg:       #0d0d0d;
+    --surface:  #141414;
+    --border:   #2a2a2a;
+    --accent:   #c8a96e;
+    --text:     #f0ece3;
+    --muted:    #888880;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 20px;
+}
+
+form{
+    background: var(--bg);
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 5);
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: var(--accent);
+}
+
+input[type="text"], input[type="number"]{
+    font-family: Georgia, sans-serif;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    font-size: 14px;
+    background: var(--border);
+    transition: border-color 0.3s;
+    color: var(--accent);
+}
+
+input[type="text"], input[type="number"]:hover{
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+button{
+    width: 100%;
+    padding: 12px;
+    background: var(--border);
+    color: var(--accent);
+    font-weight: bold;
+    border: 2px solid var(--border);
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover{
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+#result {
+    margin-top: 20px;
+    font-size: 16px;
+    text-align: center;
+    background: var(--border);
+    color: var(--accent);
+    padding: 10px;
+    margin-bottom: 10px;
+    max-width: 500px;
+    margin: 0 auto;
+    border-radius: 6px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: var(--accent);
+}
+
+h3{
+    text-align: center;
+    margin-top: 30px;
+    color: var(--accent);
+}
+
+ul {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 0;
+    list-style-type: none;
+}
+
+ul li{
+    background: var(--border);
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 6px;
+    color: var(--accent);
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Grading App</title>
+</head>
+<body>
+    <h2>Student Grading System</h2>
+    
+    <link rel="stylesheet" type="text/css" href="style.css">
+    
+    <form id="gradeForm">
+        <label for="nameInput">Student Name: </label>
+        <input type="text" placeholder="Enter your name..." id="studentName" required>
+        <br><br>
+        <label for="markInput">Mark (0-100): </label>
+        <input type="number" placeholder="Enter your mark..." id="studentMark" required>
+        <br><br>
+        <button type="submit">Submit</button>
+    </form>
+    <br>
+    <div id="result"></div>
+
+    <h3>Submitted Students:</h3>
+    <ul id="studentList"></ul>
+
+    <script src="script.js"></script> <!--At the bottom so the form can execute first before the page-->
+</body>
+</html>
